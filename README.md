@@ -1,5 +1,7 @@
 # 📧 Spam Email Detection System
 
+Live Demo Link : https://cunstjffmknvmbdrrgcvpq.streamlit.app
+
 > A complete end-to-end prototype that classifies email messages as **SPAM** or **HAM (legitimate)** in real time — built entirely in Python using open-source libraries.
 
 ---
